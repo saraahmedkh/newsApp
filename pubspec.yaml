@@ -11,6 +11,12 @@ environment:
 
 dependencies:
   google_fonts: ^8.0.1
+  dio: ^5.9.1
+  flutter_bloc: ^9.1.1
+  bloc: ^9.2.0
+  loader_overlay: ^5.0.0
+  cached_network_image: ^3.4.1
+
 
   flutter:
     sdk: flutter
